@@ -1,0 +1,17 @@
+# Core (required)
+faiss-cpu>=1.7
+numpy>=1.24
+
+# Semantic embeddings (default embedder). If this can't be installed or the
+# model can't be downloaded, the app falls back to the offline hashing embedder.
+sentence-transformers>=2.2
+
+# LLM answer generation (OpenAI, Azure OpenAI, or any OpenAI-compatible server).
+# Optional: without an API key the app uses the extractive fallback.
+openai>=1.0
+
+# Optional: enables reading .pdf documents
+pypdf>=4.0
+
+# Tests
+pytest>=7.0
